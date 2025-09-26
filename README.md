@@ -7,6 +7,6 @@ The goal is to improve problem-solving skills, strengthen Data Structures & Algo
 
 ## 📊 My LeetCode Stats  
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=light&font=Karma&ext=heatmap)
+![LeetCode Stats](https://leetcard.jacoblin.cool/vaishnnaaaviiii01?theme=light&font=Karma&ext=heatmap)
 
 *(Auto-updating via [LeetCode Stats Card](https://github.com/JacobLinCool/LeetCode-Stats-Card))*
